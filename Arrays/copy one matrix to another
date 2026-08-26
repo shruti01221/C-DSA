@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main(){
+  printf("Enter rfows and cols :");
+scanf("%d" , &r,&c);
+int A[r][c], int B[r][c];
+for(i=0;i<r;i++){
+for(j=0;j<c;j++){
+scabf("%d", &A[i][j]);
+B[i][j] = A[i][j]
+  }
+printf("Copied Matrix: ");
+for(i=0;i<r;i++){
+for(j=0;j<c;j++) printf("%d" , B[i][j]);
+printf("\n");
+}
+return0;
+}
