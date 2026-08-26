@@ -1,0 +1,29 @@
+#include <stdio.h>
+int main(){
+int r,c,i,j,k,l,count=0;
+printf("Enter rows and cols: ");
+scanf("%d %d" ,&r, &c);
+int mat[r][c] , visited[r][c]
+for(i=0;i<r;i++)
+for(j=0;j<c;j++){
+scanf("%d", &mat[i][j]);
+visited[i][j] = 0;
+}
+for(i=0;i<r;i++){
+for(j=0;j<c;j++){
+if(visited[i][j]) continue;
+int dup = 0;
+for (k=0;k<r;k++){
+for (l=0;l<c;l++){
+if(k>i||(k==i && l>j))&& mat[i][j] == mat [k][l]){
+dup++;
+visited[k][l] = 1;
+}
+}
+}
+count+= dup;
+}
+}
+printf("Duplicates in matrix = %d\n" , count);
+return0;
+}
